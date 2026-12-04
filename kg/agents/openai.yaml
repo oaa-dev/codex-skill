@@ -1,0 +1,4 @@
+interface:
+  display_name: "Knowledge Garden"
+  short_description: "Develop with project knowledge and past solutions"
+  default_prompt: "Use $kg to work with this project’s documented modules and past solutions."
